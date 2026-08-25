@@ -1,1 +1,6 @@
-# Haciendo-leer-tu-libro-favorito-a-tu-computadora-parte-1-
+libro-nlp/
+│
+├── libro.txt
+├── limpieza.py
+├── requirements.txt
+└── README.md
