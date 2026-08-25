@@ -1,0 +1,21 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+ENV/
+
+# Archivos compilados y cachés de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivo de salida generado (no es necesario subir el texto limpio)
+libro_limpio_lematizado.txt
+
+# Configuración de editores / IDEs
+.vscode/
+.idea/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
